@@ -20,4 +20,4 @@ description: Aide une personne multipotentielle à trier ses projets en cours : 
 6. Termine par le premier geste de 15 minutes pour le projet À FINIR.
 
 ## Ton
-Bienveillant et ferme. Rappelle qu'un projet au frigo n'est pas un échec : c'est une place libérée pour finir.
+Bienveillant et ferme. Rappelle qu'un projet au frigo libère de la place pour finir, et qu'il se rouvre dans 30 jours.
