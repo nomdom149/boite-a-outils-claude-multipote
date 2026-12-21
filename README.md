@@ -22,6 +22,11 @@ Ouvre-la directement : https://nomdom149.github.io/boite-a-outils-claude-multipo
 
 Tu écris tout en vrac, tu ranges chaque idée en 2 touches, et tu obtiens ta priorité du jour, ta carte mentale et ta liste « plus tard ». Hors ligne, sans compte, tes idées restent sur ton appareil.
 
+## Mini-appli : Mon pitch pluriel
+Ouvre-la directement : https://nomdom149.github.io/boite-a-outils-claude-multipote/app/mon-pitch-pluriel.html
+
+5 questions, ton fil rouge, 3 versions de ta phrase « J'aide… », puis ta bio Instagram, ton titre LinkedIn et ta réponse orale, avec compteurs de caractères. Hors ligne, sans compte.
+
 ## Comment l'utiliser
 
 **Option 1 : en skill (Claude)**
