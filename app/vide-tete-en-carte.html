@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' role='img' aria-label='Pivoine MultiPote'><circle cx='100' cy='100' r='88' fill='none' stroke='%235FA894' stroke-width='2.5'/><g class='pet'><ellipse cx='100' cy='52' rx='24' ry='44' fill='%23D9702E' opacity='.93' transform='rotate(45 100 100)'/><ellipse cx='100' cy='52' rx='24' ry='44' fill='%23D9702E' opacity='.93' transform='rotate(135 100 100)'/><ellipse cx='100' cy='52' rx='24' ry='44' fill='%23D9702E' opacity='.93' transform='rotate(225 100 100)'/><ellipse cx='100' cy='52' rx='24' ry='44' fill='%23D9702E' opacity='.93' transform='rotate(315 100 100)'/><ellipse cx='100' cy='52' rx='24' ry='44' fill='%23E8AC6C' opacity='.95' transform='rotate(0 100 100)'/><ellipse cx='100' cy='52' rx='24' ry='44' fill='%23E8AC6C' opacity='.95' transform='rotate(90 100 100)'/><ellipse cx='100' cy='52' rx='24' ry='44' fill='%23E8AC6C' opacity='.95' transform='rotate(180 100 100)'/><ellipse cx='100' cy='52' rx='24' ry='44' fill='%23E8AC6C' opacity='.95' transform='rotate(270 100 100)'/></g><circle cx='100' cy='100' r='22' fill='%23F2C48C'/><circle cx='100' cy='100' r='11' fill='%2397492A'/><g fill='%238EF0CF'><circle cx='22' cy='26' r='6'/><circle cx='182' cy='34' r='6'/><circle cx='178' cy='166' r='6'/><circle cx='26' cy='174' r='6'/></g></svg>"><title>Vide-tête en carte · MultiPote ®</title>
+<style>
+:root{--bg:#0F2430;--card:rgba(255,255,255,.06);--k:#F18B38;--m:#A7E6D3;--g:#8A99A3;--t:#fff;--d:#14222B}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% -10%,#1d4456,var(--bg) 60%);color:var(--t);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+main{max-width:760px;margin:0 auto;padding:24px 18px 60px}
+h1{font-size:28px;margin:0}.hd{display:flex;align-items:center;gap:14px}.piv{width:64px;height:64px;flex:none;filter:drop-shadow(0 0 14px rgba(241,139,56,.45))}.pet{transform-origin:100px 100px}@media (prefers-reduced-motion:no-preference){.pet{animation:ecl 6s ease-in-out infinite}@keyframes ecl{50%{transform:scale(1.06) rotate(6deg)}}}h2{font-size:18px;margin:28px 0 10px;color:var(--m)}
+.sub{color:var(--m);margin:4px 0 20px}
+.top{background:var(--k);color:var(--d);border-radius:18px;padding:16px 18px;font-weight:800;font-size:20px;margin:16px 0;box-shadow:0 0 40px rgba(241,139,56,.35)}
+.top.vide{background:var(--card);color:var(--m);box-shadow:none;font-weight:600;font-size:16px}
+form.add{display:flex;gap:10px}input[type=text],input[type=date],textarea{flex:1;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.18);color:var(--t);border-radius:12px;padding:12px;font:inherit}
+textarea{width:100%;min-height:60px}
+button{font:inherit;cursor:pointer;border-radius:12px;border:2px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07);color:var(--t);padding:10px 14px}
+button.p{background:var(--k);border-color:var(--k);color:var(--d);font-weight:800}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--m);outline-offset:2px}
+.c{background:var(--card);border:2px solid var(--g);border-radius:18px;padding:16px;margin:14px 0;backdrop-filter:blur(8px)}
+.c.f{border-color:var(--k);box-shadow:0 0 30px rgba(241,139,56,.25)}.c.p{border-color:var(--m)}
+.h{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.n{font-size:34px;font-weight:900;min-width:70px}.n small{font-size:14px;color:var(--m)}
+.t{font-weight:800;font-size:19px;flex:1}
+.v{color:var(--d);font-weight:800;font-size:12px;letter-spacing:1px;border-radius:10px;padding:5px 10px}
+.q{margin-top:12px}.q span{display:block;font-size:14px;color:#cfe;margin-bottom:6px}
+.ch{display:flex;gap:8px;flex-wrap:wrap}.ch button[aria-pressed=true]{background:var(--m);color:var(--d);border-color:var(--m);font-weight:800}
+.d{margin-top:10px;font-size:14px;color:#cfe;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.x{margin-left:auto;font-size:13px;padding:6px 10px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.note{font-size:13px;color:#9bb;margin-top:30px}
+@media (prefers-reduced-motion:no-preference){.c{transition:border-color .3s,box-shadow .3s}}
+@media print{body{background:#fff;color:#000}.add,.bar,.ch,.x,.note{display:none}.c,.top{border-color:#999;box-shadow:none;color:#000;background:#fff}}
+
+.etape{color:var(--m);font-size:14px;letter-spacing:2px;text-transform:uppercase;margin:30px 0 8px}
+textarea#vrac{min-height:170px}
+.it{background:var(--card);border:2px solid rgba(255,255,255,.15);border-radius:16px;padding:12px 14px;margin:10px 0}
+.it.pr{border-color:var(--k);box-shadow:0 0 26px rgba(241,139,56,.3)}.it.pt{opacity:.6}
+.it .l{display:flex;gap:10px;align-items:center}.it .l b{flex:1}
+.ch{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.ch button{padding:6px 10px;font-size:14px}
+.ch button[aria-pressed=true]{background:var(--m);color:var(--d);border-color:var(--m);font-weight:800}
+.ch.f button[aria-pressed=true]{background:var(--k);border-color:var(--k)}
+.bloc{background:var(--card);border:2px solid var(--m);border-radius:18px;padding:16px;margin:14px 0}
+.bloc h2{margin:0 0 8px;color:var(--k);font-size:18px}
+.sc{overflow-x:auto}#carte{width:100%;height:auto;background:rgba(0,0,0,.18);border-radius:14px}
+#md{width:100%;min-height:120px;font:13px/1.4 ui-monospace,monospace}
+ul.tard{margin:6px 0 0;padding-left:20px}
+</style></head><body><main>
+<header class="hd"><svg class="piv" viewBox="0 0 200 200" role="img" aria-label="Pivoine MultiPote"><circle cx="100" cy="100" r="88" fill="none" stroke="#5FA894" stroke-width="2.5"/><g class="pet"><ellipse cx="100" cy="52" rx="24" ry="44" fill="#D9702E" opacity=".93" transform="rotate(45 100 100)"/><ellipse cx="100" cy="52" rx="24" ry="44" fill="#D9702E" opacity=".93" transform="rotate(135 100 100)"/><ellipse cx="100" cy="52" rx="24" ry="44" fill="#D9702E" opacity=".93" transform="rotate(225 100 100)"/><ellipse cx="100" cy="52" rx="24" ry="44" fill="#D9702E" opacity=".93" transform="rotate(315 100 100)"/><ellipse cx="100" cy="52" rx="24" ry="44" fill="#E8AC6C" opacity=".95" transform="rotate(0 100 100)"/><ellipse cx="100" cy="52" rx="24" ry="44" fill="#E8AC6C" opacity=".95" transform="rotate(90 100 100)"/><ellipse cx="100" cy="52" rx="24" ry="44" fill="#E8AC6C" opacity=".95" transform="rotate(180 100 100)"/><ellipse cx="100" cy="52" rx="24" ry="44" fill="#E8AC6C" opacity=".95" transform="rotate(270 100 100)"/></g><circle cx="100" cy="100" r="22" fill="#F2C48C"/><circle cx="100" cy="100" r="11" fill="#97492A"/><g fill="#8EF0CF"><circle cx="22" cy="26" r="6"/><circle cx="182" cy="34" r="6"/><circle cx="178" cy="166" r="6"/><circle cx="26" cy="174" r="6"/></g></svg><h1>Vide-tête en carte</h1></header>
+<p class="sub">Du brouillard à un premier geste en 2 minutes.</p>
+<p class="etape">1 · Vide ta tête</p>
+<label for="vrac" style="position:absolute;left:-9999px">Tout ce qui tourne dans ta tête</label>
+<textarea id="vrac" placeholder="Écris tout ce qui tourne dans ta tête, en vrac, une idée par ligne.&#10;Relancer Sophie pour le devis&#10;Poster la vidéo de mercredi&#10;Payer la TVA&#10;Idée d'atelier en mars"></textarea>
+<div class="bar" style="margin-top:10px"><button class="p" id="ranger" type="button">Ranger mes idées</button></div>
+<div id="tri" hidden><p class="etape">2 · Range chaque idée</p><p style="margin:0;color:#cfe;font-size:14px">Une famille par idée. Coche ce qui compte : la priorité se choisit toute seule (argent sous 30 jours, puis quelqu'un qui attend, puis date proche). Touche ⭐ pour la choisir toi-même.</p><div id="items"></div></div>
+<div id="res" hidden><p class="etape">3 · Ta carte</p>
+<div class="bloc"><h2>Ta priorité du jour</h2><div id="prio" style="font-weight:800;font-size:19px"></div><div id="pourquoi" style="color:#cfe;font-size:14px;margin-top:4px"></div></div>
+<div class="bloc"><h2>Ton premier geste (10 minutes)</h2><label for="g" style="position:absolute;left:-9999px">Premier geste</label><textarea id="g" placeholder="Un geste si petit que tu peux le commencer tout de suite : ouvrir tel fichier, écrire telle phrase…"></textarea></div>
+<div class="bloc"><h2>Ta carte mentale</h2><div class="sc"><svg id="carte" role="img" aria-label="Carte mentale de tes idées"></svg></div>
+<details style="margin-top:10px"><summary>Version Markmap (pour une carte interactive)</summary><textarea id="md" readonly></textarea><div class="bar" style="margin-top:8px"><button type="button" id="cop">Copier</button><a class="p" id="mm" href="https://markmap.js.org/repl" target="_blank" rel="noopener" style="text-decoration:none;color:var(--d);background:var(--k);border-radius:12px;padding:10px 14px;font-weight:800">Ouvrir Markmap</a></div></details></div>
+<div class="bloc"><h2>Ta liste « plus tard »</h2><ul class="tard" id="tard"></ul><p style="color:#cfe;font-size:14px;margin:8px 0 0">Rien n'est perdu : tout est noté ici.</p></div></div>
+<div class="bar"><button type="button" id="imp">Imprimer ou PDF</button><button type="button" id="raz">Tout effacer</button></div>
+<p class="note"><a href="../index.html" style="color:#A7E6D3">← Tous les outils de la boîte</a><br>Tes idées restent sur cet appareil (stockage du navigateur). Rien n'est envoyé nulle part.<br>Boîte à outils Claude des MultiPote ®</p>
+</main><script>
+const FAM=['Clients et argent','Contenu','Projets','Admin','Moi'];
+const FL=[['a','💰 rapporte sous 30 j',100],['q','🙋 quelqu\'un attend',10],['d','📅 date proche',1]];
+const K='vide-tete-multipote';let S=JSON.parse(localStorage.getItem(K)||'{"vrac":"","it":[],"g":"","star":null}');
+const sv=()=>localStorage.setItem(K,JSON.stringify(S));
+const $=i=>document.getElementById(i);
+const court=t=>{const m=t.trim().split(/\s+/);return m.slice(0,6).join(' ')+(m.length>6?'…':'')};
+const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function prio(){const c=S.it.map((x,i)=>({...x,i})).filter(x=>!x.tard);if(!c.length)return null;
+ if(S.star!=null&&S.it[S.star]&&!S.it[S.star].tard)return S.star;
+ const sc=x=>FL.reduce((s,[k,,v])=>s+(x[k]?v:0),0);const b=c.sort((a,b)=>sc(b)-sc(a)||a.i-b.i)[0];return b.i}
+function pourquoi(i){if(i==null)return'';if(S.star===i)return'Tu l\'as choisie toi-même.';const x=S.it[i];
+ return x.a?'Elle peut rapporter de l\'argent dans les 30 jours.':x.q?'Quelqu\'un attend après toi.':x.d?'Sa date approche.':'Rien n\'est urgent : commence par la première idée notée.'}
+function rendre(){$('vrac').value=S.vrac;$('g').value=S.g||'';const n=S.it.length;$('tri').hidden=!n;$('res').hidden=!n;if(!n){sv();return}
+ const P=prio();const L=$('items');L.innerHTML='';
+ S.it.forEach((x,i)=>{const d=document.createElement('div');d.className='it'+(i===P?' pr':'')+(x.tard?' pt':'');
+  d.innerHTML='<div class="l"><b></b><button type="button" class="st" aria-pressed="'+(i===P)+'" aria-label="Choisir comme priorité">⭐</button></div><div class="ch f" role="group" aria-label="Famille"></div><div class="ch o" role="group" aria-label="Critères"></div>';
+  d.querySelector('b').textContent=x.t;
+  FAM.forEach(f=>{const b=document.createElement('button');b.type='button';b.textContent=f;b.setAttribute('aria-pressed',x.f===f);b.onclick=()=>{x.f=f;rendre()};d.querySelector('.f').append(b)});
+  [...FL,['tard','⏳ plus tard']].forEach(([k,l])=>{const b=document.createElement('button');b.type='button';b.textContent=l;b.setAttribute('aria-pressed',!!x[k]);b.onclick=()=>{x[k]=!x[k];if(k==='tard'&&x.tard&&S.star===i)S.star=null;rendre()};d.querySelector('.o').append(b)});
+  d.querySelector('.st').onclick=()=>{S.star=S.star===i?null:i;if(S.star!=null)S.it[i].tard=false;rendre()};
+  L.append(d)});
+ $('prio').textContent=P==null?'Tout est « plus tard » : choisis une idée avec ⭐.':S.it[P].t;$('pourquoi').textContent=pourquoi(P);
+ const act=S.it.map((x,i)=>({...x,i})).filter(x=>!x.tard);
+ const G=[...FAM,'À ranger'].map(f=>[f,act.filter(x=>(x.f||'À ranger')===f)]).filter(g=>g[1].length);
+ let md='# Ma tête aujourd\'hui\n';G.forEach(([f,xs])=>{md+='\n## '+f+'\n';xs.forEach(x=>md+='- '+(x.i===P?'⭐ ':'')+court(x.t)+'\n')});$('md').value=md;
+ const C=['#F18B38','#A7E6D3','#E8AC6C','#8EF0CF','#F2C48C','#8A99A3'];let y=78,sv2='';
+ G.forEach(([f,xs])=>{const col=C[FAM.indexOf(f)<0?5:FAM.indexOf(f)],fy=y;
+  sv2+=`<path d="M40 52 L40 ${fy-14} Q40 ${fy} 54 ${fy}" stroke="${col}" stroke-width="3" fill="none"/><circle cx="62" cy="${fy}" r="6" fill="${col}"/><text x="76" y="${fy+6}" fill="${col}" font-weight="800" font-size="19">${esc(f)}</text>`;
+  xs.forEach((x,k)=>{const iy=fy+36*(k+1);sv2+=`<path d="M62 ${fy+6} L62 ${iy-12} Q62 ${iy} 74 ${iy}" stroke="${col}" stroke-width="2" fill="none" opacity=".8"/><text x="82" y="${iy+6}" fill="#fff" font-size="17"${x.i===P?' font-weight="800"':''}>${x.i===P?'⭐ ':''}${esc(court(x.t))}</text>`});
+  y=fy+36*(xs.length+1)+8});
+ const H=y-10;
+ $('carte').setAttribute('viewBox','0 0 420 '+H);
+ $('carte').innerHTML=`<rect x="8" y="10" width="190" height="42" rx="16" fill="#F18B38"/><text x="103" y="37" text-anchor="middle" font-weight="800" font-size="16" fill="#14222B">Ma tête aujourd'hui</text>`+sv2;
+ $('carte').style.fontFamily='system-ui,sans-serif';
+ const T=S.it.filter(x=>x.tard);$('tard').innerHTML=T.length?T.map(x=>'<li>'+esc(x.t)+'</li>').join(''):'<li>Rien pour l\'instant.</li>';sv()}
+$('ranger').onclick=()=>{S.vrac=$('vrac').value;const deja=new Set(S.it.map(x=>x.t));
+ S.vrac.split(/\n+/).map(t=>t.replace(/^[-•*\s]+/,'').trim()).filter(t=>t&&!deja.has(t)).forEach(t=>S.it.push({t}));
+ const keep=new Set(S.vrac.split(/\n+/).map(t=>t.replace(/^[-•*\s]+/,'').trim()));S.it=S.it.filter(x=>keep.has(x.t));S.star=null;rendre();$('tri').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+$('vrac').oninput=e=>{S.vrac=e.target.value;sv()};$('g').oninput=e=>{S.g=e.target.value;sv()};
+$('cop').onclick=()=>{navigator.clipboard.writeText($('md').value).then(()=>{$('cop').textContent='Copié ✓';setTimeout(()=>$('cop').textContent='Copier',1500)})};
+$('imp').onclick=()=>print();
+$('raz').onclick=()=>{if(confirm('Effacer toutes tes idées de cet appareil ?')){S={vrac:'',it:[],g:'',star:null};rendre()}};
+rendre();
+</script></body></html>

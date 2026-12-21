@@ -17,6 +17,11 @@ Ouvre-la directement : https://nomdom149.github.io/boite-a-outils-claude-multipo
 
 Tu ajoutes tes projets, tu réponds à 3 questions pour chacun, et l'appli te dit lequel finir cette semaine. Elle fonctionne hors ligne et sans compte, et tes projets restent sur ton appareil. Pour l'avoir sans connexion, télécharge le fichier [app/tri-des-projets.html](app/tri-des-projets.html) et ouvre-le dans ton navigateur.
 
+## Mini-appli : Vide-tête en carte
+Ouvre-la directement : https://nomdom149.github.io/boite-a-outils-claude-multipote/app/vide-tete-en-carte.html
+
+Tu écris tout en vrac, tu ranges chaque idée en 2 touches, et tu obtiens ta priorité du jour, ta carte mentale et ta liste « plus tard ». Hors ligne, sans compte, tes idées restent sur ton appareil.
+
 ## Comment l'utiliser
 
 **Option 1 : en skill (Claude)**
