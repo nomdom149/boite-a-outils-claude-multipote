@@ -12,6 +12,11 @@ Par Hanane Risayindi, « La Dame à la fleur orange » · Instagram @cerveauplur
 | [tri-des-projets](skills/tri-des-projets/SKILL.md) | Tes projets notés sur l'argent, l'énergie et le temps : 1 à finir, 2 en pause, le reste au frigo, avec un tableau de bord visuel. |
 | [mon-pitch-pluriel](skills/mon-pitch-pluriel/SKILL.md) | Ta phrase « je fais quoi » en 3 morceaux, déclinée en bio Instagram, titre LinkedIn et réponse orale de 10 s. |
 
+## Mini-appli : Tri des projets
+Ouvre-la directement : https://nomdom149.github.io/boite-a-outils-claude-multipote/app/tri-des-projets.html
+
+Tu ajoutes tes projets, tu réponds à 3 questions pour chacun, et l'appli te dit lequel finir cette semaine. Elle fonctionne hors ligne et sans compte, et tes projets restent sur ton appareil. Pour l'avoir sans connexion, télécharge le fichier [app/tri-des-projets.html](app/tri-des-projets.html) et ouvre-le dans ton navigateur.
+
 ## Comment l'utiliser
 
 **Option 1 : en skill (Claude)**
